@@ -48,14 +48,13 @@ blog = "/:section/:year/:month/:day/:slug/"
 # Image processing configuration.
 [imaging]
 resampleFilter = "CatmullRom"
-quality = 75
 anchor = "smart"
 
 # Language configuration
 
 [languages]
 [languages.zh-tw]
-languageName = "中文"
+label = "中文"
 contentDir = "content/zh-tw"
 # Weight used for sorting.
 weight = 1
@@ -65,7 +64,7 @@ description = "Learn How to Learn Taigi in 9 Days!"
 
 [languages.en]
 disabled = true
-languageName = "English"
+label = "English"
 contentDir = "content/en"
 # Weight used for sorting.
 weight = 3
@@ -148,6 +147,8 @@ from_year = 2018
 breadcrumb_disable = false
 # Set to false if you don't want to display a logo (/assets/icons/logo.svg) in the top navbar
 navbar_logo = false
+# Keep the always-dark navbar that Docsy used before 0.14
+navbar_theme = "dark"
 # Set to true if you don't want the top navbar to be translucent when over a `block/cover`, like on the homepage.
 navbar_translucent_over_cover_disable = false
 # Enable to show the side bar menu in its compact state.
@@ -194,9 +195,9 @@ desc = "Hê-bí"
 # workspace = "docsy.work"
 [module.hugoVersion]
 extended = true
-min = "0.151.0"
+min = "0.160.1"
 [[module.imports]]
-path = "github.com/google/docsy"
+path = "github.com/docsy/docsy/theme"
 disable = false
 
 # Configure Google Analytics

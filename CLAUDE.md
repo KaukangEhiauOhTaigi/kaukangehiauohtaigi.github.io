@@ -17,15 +17,17 @@ npm run build:preview    # Preview build (minified, for Netlify deploy previews)
 npm run check:links      # Check for broken links (runs build first via precheck:links)
 npm run clean            # Remove public/ and resources/
 npm run test             # Alias for check:links
+npm run update:docsy     # Update the Docsy theme module and re-pack its npm deps
 ```
 
 For local Docsy development (using a local clone): `npm run local -- npm run serve`
 
 ## Tech Stack
 
-- **Hugo** (extended) v0.154.5 — static site generator, min version 0.151.0
-- **Docsy** v0.13.0 — Hugo theme (imported as Go module from github.com/google/docsy)
-- **Node.js 20** — build tooling (PostCSS, autoprefixer)
+- **Hugo** (extended) v0.166.0 — static site generator (from the `hugo-extended` npm package), min version 0.160.1
+- **Docsy** v0.18.1 — Hugo theme (imported as Hugo module from github.com/docsy/docsy/theme; needs Go to download)
+- **Dart Sass** — `sass-embedded` npm package; run Hugo through npm scripts so `sass` is on PATH
+- **Node.js 24** — build tooling; Bootstrap and Font Awesome come via `hugo mod npm pack` into `packages/hugoautogen` (npm workspace)
 - **Go modules** — Hugo module dependency management (`go.mod`/`go.sum`)
 
 ## Content Structure
