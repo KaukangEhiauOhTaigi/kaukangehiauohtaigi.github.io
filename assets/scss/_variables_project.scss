@@ -8,15 +8,14 @@ $primary: #386922;
 $secondary: #daa543;
 $info: #aadfc7;
 
+// Site font: jf open 粉圓 (SIL OFL). Preloaded in layouts/_partials/hooks/head-end.html.
 @font-face {
     font-family: 'Taibun';
     font-weight: 400;
     font-display: swap;
-    src: local('Taibun'),
-        url('/fonts/jf-openhuninn-2.0.woff2') format('woff2'), // Chrome 26+, Opera 23+, Firefox 39+  
-        url('/fonts/jf-openhuninn-2.0.woff') format('woff'); // Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+  
-    // url('/fonts/iansui.woff2') format('woff2'), // Chrome 26+, Opera 23+, Firefox 39+  
-    // url('/fonts/iansui.woff') format('woff'); // Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+  
+    src: local('jf-openhuninn-2.0'),
+        url('/fonts/jf-openhuninn-2.0.woff2') format('woff2');
 }
 
-$font-family-base: 'Taibun';
+// Fallbacks show while the web font loads and for any character it lacks.
+$font-family-base: 'Taibun', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', system-ui, sans-serif;

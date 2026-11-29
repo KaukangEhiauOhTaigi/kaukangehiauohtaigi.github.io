@@ -16,27 +16,30 @@ jobs:
       group: ${{ github.workflow }}-${{ github.ref }}
     steps:
       - name: Git checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         with:
           submodules: true
           fetch-depth: 0         # Fetch all history for .GitInfo and .Lastmod
 
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+      # Hugo and Dart Sass come from npm (hugo-extended, sass-embedded);
+      # Go is needed to download the Docsy theme as a Hugo module.
+      - name: Setup Go
+        uses: actions/setup-go@v5
         with:
-          hugo-version: '0.125.4'
-          extended: true
+          go-version: 'stable'
+          cache: false
 
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
+          cache: 'npm'
 
-      - run: npm install
+      - run: npm ci
       - run: npm run build:production
 
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         if: ${{ github.ref == 'refs/heads/main' }} # <-- specify same branch as above here
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

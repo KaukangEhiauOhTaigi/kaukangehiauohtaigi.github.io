@@ -29,7 +29,7 @@ url: haksip/gihoat
 - [2000 《大學台語文選》 上冊 鄭良偉等編](https://www.sanmin.com.tw/product/index/001548561)
   - 附錄二 台語的構詞法
   - 附錄三 台語的句法
-- [2009 《台湾語-ＣＤ＋音声アプリ （ニュ−エクスプレスプラス）会話+文法》村上嘉英](https://taiwan.kinokuniya.com/bw/9784560088395)
+- [2009 《台湾語-ＣＤ＋音声アプリ （ニュ−エクスプレスプラス）会話+文法》村上嘉英](https://www.hakusuisha.co.jp/book/b670351.html)
 - [2015 《たったの７２パタ−ンでこんなに話せる台湾語会話 （Ａｓｕｋａ ｂｕｓｉｎｅｓｓ ＆ ｌａｎｇｕａｇｅ ｂｏｏｋ）》 趙怡華](https://taiwan.kinokuniya.com/bw/9784756917942)
 - [2015 《Taiwanese Grammar: A Concise Reference》Philip T. Lin](https://www.amazon.com/Taiwanese-Grammar-Reference-Philip-Lin/dp/0996398201)
 - [2016 《台語e規模與構成 基礎文法》吳國安](https://www.sanmin.com.tw/Product/index/005909250)
