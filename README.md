@@ -41,6 +41,10 @@ Pushing to `main` runs `.github/workflows/deploy-github-pages.yml`, which builds
 the site and publishes it to the `gh-pages` branch. Pull requests are built but
 not deployed.
 
-## Copyright
+## Licence
 
-Content is for non-profit learning use only. Author: Ngô͘ Hê-bí.
+- **Content** (`content/`, `static/images/`): all rights reserved, for
+  non-profit learning use only. See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+- **Site code and configuration**: Apache License 2.0. See [LICENSE](LICENSE).
+
+Author: Ngô͘ Hê-bí.
