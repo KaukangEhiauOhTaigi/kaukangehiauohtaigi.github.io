@@ -3,12 +3,14 @@ updates:
 - package-ecosystem: npm
   directory: "/"
   schedule:
-    interval: daily
-    time: '20:00'
-  open-pull-requests-limit: 10
-- package-ecosystem: bundler
+    interval: weekly
+  open-pull-requests-limit: 5
+  ignore:
+  # Hugo and Dart Sass are pinned to the versions the Docsy theme is tested with;
+  # bump them together with the theme (npm run update:docsy).
+  - dependency-name: hugo-extended
+  - dependency-name: sass-embedded
+- package-ecosystem: github-actions
   directory: "/"
   schedule:
-    interval: daily
-    time: '20:00'
-  open-pull-requests-limit: 10
+    interval: monthly

@@ -1,5 +1,6 @@
 ---
 title: 狗公會曉學台語
+description: 台語文欲入門，咱請內底坐。台灣字是咱自本，粒積語句靠台文，傳承母語顧根本，做伙學習台語文。Learn How to Learn Taigi in 9 Days!
 ---
 
 {{< blocks/cover title="狗公會曉學台語" image_anchor="top" height="full" >}}

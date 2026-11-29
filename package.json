@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "version.next": "1.1.0-dev.0-unreleased",
   "description": "狗公會曉學台語",
-  "repository": "github:google/docsy-example",
+  "repository": "github:KaukangEhiauOhTaigi/kaukangehiauohtaigi.github.io",
   "homepage": "https://oh.taigi.info/",
   "author": "狗公會曉學台語",
-  "bugs": "https://github.com/google/docsy-example/issues",
+  "bugs": "https://github.com/KaukangEhiauOhTaigi/kaukangehiauohtaigi.github.io/issues",
   "spelling": "cSpell:ignore HTMLTEST precheck postbuild -",
   "scripts": {
     "_build": "npm run _hugo-dev --",
@@ -42,5 +42,12 @@
   },
   "workspaces": [
     "packages/hugoautogen"
-  ]
+  ],
+  "private": true,
+  "overrides": {
+    "adm-zip": "^0.6.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
 }
