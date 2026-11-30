@@ -8,10 +8,10 @@ description: 台語文欲入門，咱請內底坐。台灣字是咱自本，粒�
   台語文欲入門，咱請內底坐 <i class="fa-solid fa-door-open ms-2"></i>
 </a>
 <a class="btn btn-lg btn-secondary me-3 mb-4" href="/chuliau/">
-  台語文資料 <i class="fa-solid fa-server ms-2" style="color:#333;"></i>
+  台語文資料 <i class="fa-solid fa-server ms-2"></i>
 </a>
 <p class="lead mt-5">Learn How to Learn Taigi in 9 Days!</p>
-{{< blocks/link-down color="info" >}}
+{{< blocks/link-down color="light" >}}
 {{< /blocks/cover >}}
 
 {{% blocks/lead color="primary" %}}
@@ -31,7 +31,7 @@ Chò-hóe ha̍k-si̍p Tâi-gí-bûn
 {.h2 .text-center}
 {{% /blocks/lead %}}
 
-{{% blocks/section color="dark" type="row" %}}
+{{% blocks/section color="white" type="row" %}}
 
 {{% blocks/feature icon="fa-lightbulb" title="學習有系統，工具真利便，撇步報你知" %}}
 有經驗，無藏步，做你ê光明燈，每1 ê人攏有法度輕鬆學。台文工具真利便，初學者感覺上困難ê所在變簡單--lo͘h！
@@ -50,7 +50,7 @@ Chò-hóe ha̍k-si̍p Tâi-gí-bûn
 
 {{% /blocks/section %}}
 
-{{% blocks/lead %}}
+{{% blocks/lead color="info" %}}
 除了台語文入門，koh有紹介台語文資源百百款！
 {.h1 .text-center}
 {{% /blocks/lead %}}
@@ -74,7 +74,7 @@ Chò-hóe ha̍k-si̍p Tâi-gí-bûn
 
 {{% /blocks/section %}}
 
-{{% blocks/section %}}
+{{% blocks/section color="secondary" %}}
 跟狗公學台語文上時行！Oáng！
 {.h1 .text-center}
 {{% /blocks/section %}}

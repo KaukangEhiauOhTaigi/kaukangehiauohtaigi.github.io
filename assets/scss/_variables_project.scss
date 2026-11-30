@@ -4,9 +4,54 @@ Add styles or override variables from the theme here.
 
 */
 
-$primary: #386922;
-$secondary: #daa543;
-$info: #aadfc7;
+// Palette sampled from the home cover (content/zh-tw/featured-background.jpg).
+$kk-jade-deep: #1b7353; // darkened "TÂI" bandana
+$kk-jade:      #69c99d; // "TÂI" bandana
+$kk-gold:      #f5c723; // "OÂN" bandana
+$kk-sky:       #7ab5d1; // sky
+$kk-grass:     #5c8f2a; // deepened grass
+$kk-amber:     #f0a53a; // fallen leaf
+$kk-brick:     #b4423b; // book cover
+$kk-forest:    #153d2f; // navbar
+
+// Warm gray scale (book page -> dog outline). Bootstrap derives borders,
+// secondary/tertiary backgrounds and the dark-mode surfaces from these.
+$gray-100: #f8f1e4;
+$gray-200: #efe6d6;
+$gray-300: #e0d5c3;
+$gray-400: #cdc1ae;
+$gray-500: #a89e90;
+$gray-600: #6f675f;
+$gray-700: #4d4742;
+$gray-800: #36322f;
+$gray-900: #262321;
+
+$primary:   $kk-jade-deep;
+$secondary: $kk-gold;
+$success:   $kk-grass;
+$info:      $kk-sky;
+$warning:   $kk-amber;
+$danger:    $kk-brick;
+$light:     $gray-100;
+$dark:      $gray-900;
+
+// Light mode
+$body-bg:    #fffaf1;
+$body-color: $gray-900;
+$code-color: #a83c36;
+
+// Dark mode ([data-bs-theme=dark]; also the scope of the always-dark navbar)
+$body-bg-dark:               #1f1d1b;
+$body-color-dark:            #e9e1d3;
+$link-color-dark:            $kk-jade;
+$primary-text-emphasis-dark: #8fd9b7;
+$code-color-dark:            #e39a8f;
+
+// Navbar (hugo.toml: navbar_theme = "dark"). Keep --bs-bg-opacity so the bar
+// stays translucent over blocks/cover.
+$td-navbar-bg-color:      rgba(#{to-rgb($kk-forest)}, var(--bs-bg-opacity));
+$navbar-dark-color:       rgba($white, 0.85);
+$navbar-dark-hover-color: $white;
 
 // Site font: Huninn (jf open 粉圓, SIL OFL), loaded from Google Fonts in
 // layouts/_partials/hooks/head-end.html. Fallbacks show while it loads.

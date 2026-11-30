@@ -10,19 +10,19 @@ Learn How to Learn Taigi in 9 Days!
 <!-- {.mt-5} -->
 {{% /blocks/cover %}}
 
-{{% blocks/lead %}}
+{{% blocks/lead color="primary" %}}
 「狗公」、「九工」攏是「káu kang」，相招你撥9工ê時日，跟台灣狗公－烏狗兄讀看māi、學看māi！
 {.h3 .text-center}
 {{% /blocks/lead %}}
 
-{{% blocks/section %}}
+{{% blocks/section color="white" %}}
 《狗公會曉學台語》是1本台語文入門教材。
 {.h2 .text-center}
 進前號做《Hê-bí ê台語台文基礎教材》（A Textbook of Basic Taigi Phonics and Writing System By Hê-bí），咧教Taigi orthography，也就是台語正寫法（chèng-siá-hoat）。
 {.h3 .text-center .mt-5}
 {{% /blocks/section %}}
 
-{{% blocks/lead %}}
+{{% blocks/lead color="light" %}}
 《狗公會曉學台語》台語文入門教材 PDF 檔案免費提供大家 download，使用著代表你同意遵守授權條款：
 {.h3 .text-center}
 <a style="display:block; padding:10px" href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant" target="_blank">
@@ -36,7 +36,7 @@ Learn How to Learn Taigi in 9 Days!
 {.h3 .text-center .mt-3}
 {{% /blocks/lead %}}
 
-{{% blocks/section %}}
+{{% blocks/section color="white" %}}
 ![kauchai_logo](/images/kauchai_logo.jpg)
 {.text-center}
 

@@ -7,3 +7,84 @@
 .td-page-meta__print {
     display: none;
 }
+
+// ---- Cover-image theme ----
+
+// Paper-coloured blocks follow the colour mode (Docsy's td-box--* colours are
+// static, and their links default to Bootstrap blue).
+.td-box--white,
+.td-box--light {
+  color: var(--bs-body-color);
+
+  p > a,
+  span > a {
+    color: var(--bs-link-color);
+
+    &:hover,
+    &:focus {
+      color: var(--bs-link-hover-color);
+    }
+  }
+}
+
+.td-box--white {
+  background-color: var(--bs-body-bg);
+
+  .td-arrow-down::before {
+    border-top-color: var(--bs-body-bg);
+  }
+}
+
+.td-box--light {
+  background-color: var(--bs-tertiary-bg);
+
+  .td-arrow-down::before {
+    border-top-color: var(--bs-tertiary-bg);
+  }
+}
+
+// Links on jade/charcoal blocks (and the footer, which extends .td-box--dark).
+.td-box--primary,
+.td-box--dark {
+  a:not(.btn) {
+    color: tint-color($secondary, 60%);
+
+    &:hover,
+    &:focus {
+      color: $white;
+    }
+  }
+}
+
+.td-navbar {
+  --td-navbar-border-bottom: 1px solid #{rgba($white, 0.08)};
+}
+
+// --bs-primary stays deep jade in dark mode (2.9:1 on charcoal); use the
+// bandana jade for these accent borders instead.
+@include color-mode(dark) {
+  .td-toc #TableOfContents a.active,
+  .td-content blockquote {
+    border-left-color: var(--bs-link-color);
+  }
+}
+
+// Cover: darker behind navbar/title, clear over the dogs and the book.
+.td-cover-block.td-overlay--dark::after {
+  background: linear-gradient(
+    to bottom,
+    rgba($dark, 0.5),
+    rgba($dark, 0.28) 45%,
+    rgba($dark, 0.08)
+  );
+}
+
+.td-cover-block .td-overlay__inner {
+  text-shadow:
+    0 1px 2px rgba($dark, 0.6),
+    0 0 1.25rem rgba($dark, 0.35);
+
+  .btn {
+    text-shadow: none;
+  }
+}

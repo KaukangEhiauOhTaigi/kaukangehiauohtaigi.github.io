@@ -9,7 +9,7 @@ cascade: {type: "about"}
 <!-- {.mt-5} -->
 {{% /blocks/cover %}}
 
-{{% blocks/lead %}}
+{{% blocks/lead color="primary" %}}
 平安，我叫Hê-bí。全職ê台語文工作者、台語文正常化ê chhui-sak者。
 {.h3 .text-center}
 
@@ -20,12 +20,12 @@ cascade: {type: "about"}
 {.h3 .text-center .mt-5}
 {{% /blocks/lead %}}
 
-{{% blocks/section %}}
+{{% blocks/section color="white" %}}
 Nā想beh知影我teh做siáⁿ，beh連絡，ē-sái來我ê [網址樹á](https://linktr.ee/ngoohebi) 看māi--leh。
 {.h3 .text-center}
 {{% /blocks/section %}}
 
-{{% blocks/section %}}
+{{% blocks/section color="light" %}}
 Chit ê網站ê資料初初是我上課ê資料，mā整理公開奉獻hō͘所有ê台語文學習者thang ka-tī利用、學習。
 {.h3 .text-center}
 
