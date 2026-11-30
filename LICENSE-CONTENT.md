@@ -13,4 +13,5 @@ copy or redistribute it in any form.
 
 The Apache License 2.0 in `LICENSE` covers only the site's code and
 configuration (templates, styles, build scripts and settings). It does not
-cover the content. Fonts under `static/fonts/` remain under their own licences.
+cover the content. The site font, Huninn (served by Google Fonts), is under
+the SIL Open Font License.

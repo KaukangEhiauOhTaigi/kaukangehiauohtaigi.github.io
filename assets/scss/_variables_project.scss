@@ -8,14 +8,6 @@ $primary: #386922;
 $secondary: #daa543;
 $info: #aadfc7;
 
-// Site font: jf open 粉圓 (SIL OFL). Preloaded in layouts/_partials/hooks/head-end.html.
-@font-face {
-    font-family: 'Taibun';
-    font-weight: 400;
-    font-display: swap;
-    src: local('jf-openhuninn-2.0'),
-        url('/fonts/jf-openhuninn-2.0.woff2') format('woff2');
-}
-
-// Fallbacks show while the web font loads and for any character it lacks.
-$font-family-base: 'Taibun', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', system-ui, sans-serif;
+// Site font: Huninn (jf open 粉圓, SIL OFL), loaded from Google Fonts in
+// layouts/_partials/hooks/head-end.html. Fallbacks show while it loads.
+$font-family-base: 'Huninn', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', system-ui, sans-serif;
