@@ -24,7 +24,7 @@ jobs:
       # Hugo and Dart Sass come from npm (hugo-extended, sass-embedded);
       # Go is needed to download the Docsy theme as a Hugo module.
       - name: Setup Go
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version: 'stable'
           cache: false
