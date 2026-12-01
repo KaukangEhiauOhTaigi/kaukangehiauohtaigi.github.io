@@ -3,3 +3,6 @@ resources/
 node_modules/
 .hugo_build.lock
 packages/hugoautogen/hugo_packagemeta.json
+
+# Claude Code personal settings (per machine)
+.claude/settings.local.json
